@@ -1,0 +1,13 @@
+# ── Core ML / DL ─────────────────────────────────────────
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+kagglehub>=0.2
+
+# ── Desktop GUI ──────────────────────────────────────────
+PyQt5>=5.15
+matplotlib>=3.7
+
+# ── Packet Sniffing ──────────────────────────────────────
+scapy>=2.5
